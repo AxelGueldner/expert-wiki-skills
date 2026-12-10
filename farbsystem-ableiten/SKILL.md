@@ -17,16 +17,23 @@ Dieses Skill füllt ihn, es ändert ihn nicht.
 
 ## Grundregeln
 
-1. **Herkunft je Wert ausweisen.** Jede Zeile trägt „Quelle" oder „abgeleitet".
-   Ein belegter Wert ist bindend und nur mit dem Auftraggeber änderbar, ein
-   abgeleiteter ist ein Vorschlag. Ohne diese Spalte weiß später niemand mehr,
-   was verhandelbar ist — und genau daran scheitern solche Systeme.
+1. **Herkunft je Wert ausweisen** — drei Kategorien, nicht zwei:
+   **Quelle** (belegt, nur mit dem Auftraggeber änderbar), **abgeleitet**
+   (regelbasiert hergeleitet, durch Neuableitung revidierbar, Regel steht dabei)
+   und **gesetzt** (menschliche Entscheidung, meist dialogisch eingebracht).
+   Gesetzte Werte brauchen **Zuschreibung: wer und wann** — ohne sie ist
+   „durch den Designer bestimmt" so wenig überprüfbar wie eine Erfindung.
+   Ohne diese Spalte weiß später niemand mehr, was verhandelbar ist — und
+   genau daran scheitern solche Systeme.
 2. **Rechnen, melden, nicht urteilen.** Wo Markentreue und Kontrast kollidieren,
    wird der Preis beider Wege beziffert und die Entscheidung dem Nutzer
    überlassen. Das ist dieselbe Regel wie beim Umgang mit externer Guidance.
-3. **Nichts erfinden, was belegt sein müsste.** Eine fehlende Schriftfamilie
-   wird gemeldet, nicht gewählt. Zustandsfarben werden als Setzung kenntlich
-   gemacht, nicht als Ableitung getarnt.
+3. **Nichts erfinden, was belegt sein müsste — erfragen statt wählen.** Eine
+   fehlende Schriftfamilie wird nicht gewählt, sondern erfragt und als `gesetzt`
+   mit Zuschreibung eingetragen. Ein eigener Vorschlag ist erlaubt, bleibt aber
+   **Vorschlag**, bis er bestätigt ist; erst dann wird er `gesetzt` mit Namen
+   und Datum. Zustandsfarben werden ebenso behandelt — als Setzung kenntlich,
+   nicht als Ableitung getarnt.
 4. **Nicht ins BaseFramework schreiben.** Ergebnisse gehören in die
    `design-rules.md` der Marke und ins `log.md` des Projekts.
 
@@ -97,11 +104,16 @@ keine reine Geschmacksentscheidung — darauf hinweisen, ohne sie zu treffen.
 Positiv, Warnung, Fehler lassen sich aus einer Markenpalette nicht gewinnen.
 Sie sind eine bewusste Setzung, stehen außerhalb der 60/30/10-Verteilung und
 gehören laut Standard als Rohwert in `color/map` unter `state/<zustand>/…`.
-Vorschlagen und als Setzung kennzeichnen — oder beim Nutzer erfragen.
+
+Beim Nutzer erfragen. Ein eigener Vorschlag darf dabei stehen — Kontrastwerte
+dafür kann dieses Skill rechnen —, aber er wird erst durch Bestätigung zu einem
+`gesetzt`-Wert mit Namen und Datum. Unbestätigt bleibt er ein Vorschlag und
+wird als solcher markiert.
 
 ### 7. Eintragen und protokollieren
 
-- Palette mit **Herkunftsspalte** und Ableitungsregel in `design-rules.md`.
+- Palette mit **Herkunftsspalte** in `design-rules.md`: bei abgeleiteten Werten
+  die Ableitungsregel, bei gesetzten Name und Datum.
 - Kontrasttabelle für beide Modi daneben, damit die Prüfung nachvollziehbar bleibt.
 - Offene Entscheidungen ausdrücklich als offen markieren und benennen, was sie blockieren.
 - Eintrag im `log.md`: was abgeleitet wurde, nach welcher Regel, welcher Konflikt
@@ -123,3 +135,10 @@ Vorschlagen und als Setzung kennzeichnen — oder beim Nutzer erfragen.
 - **Abgeleitete Werte ohne Kennzeichnung eintragen.** Der häufigste und
   folgenreichste Fehler — er macht Agenturvorschläge später ununterscheidbar
   von Markenvorgaben.
+- **Eine gesetzte Angabe ohne Zuschreibung.** „Durch den Designer bestimmt"
+  ohne Name und Datum ist für einen späteren Leser nicht von einer Erfindung
+  zu unterscheiden — der Zweck der Spalte entfällt damit.
+- **Einen Lead für einen Beleg halten.** Die in einem Quell-PDF eingebetteten
+  Schriften (`pdffonts`) verraten oft die gesuchte Hausschrift, sind aber die
+  Schriften *dieses Dokuments*, nicht zwingend die der Marke. Als Lead melden,
+  bestätigen lassen, dann als `gesetzt` eintragen.
